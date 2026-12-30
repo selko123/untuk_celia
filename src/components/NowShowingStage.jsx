@@ -8,8 +8,8 @@ export default function NowShowingStage({ onSelectTheater }) {
   return (
     <div className="stage-wrapper now-showing-stage">
       <div className="marquee-board">
-        <h2 className="marquee-title">NOW SHOWING</h2>
-        <p className="marquee-subtitle">Pilih teater yang mau kamu masuki</p>
+        <h2 className="marquee-title">UNTUK CELIA</h2>
+        <p className="marquee-subtitle">Pilih teater yang mau di lihat</p>
       </div>
 
       <div className="theater-grid">
